@@ -9,6 +9,8 @@ const WORKS = {
                 des:'Dirección, edición y postproducción: spots, corto y contenido de marca.', den:'Directing, editing and post: commercials, short film and branded content.'},
   boticario:   {t:'Boticario Mágico', es:'Entorno 3D', en:'3D environment', f:'3d', big:1, dur:'0:43',
                 des:'Escenario modelado y texturizado combinando 3D con Grease Pencil.', den:'Environment modelled and textured, blending 3D with Grease Pencil.'},
+  navidad:     {t:'Navidad 2026', es:'Entorno 3D · IA', en:'3D environment · AI', f:'3d', big:1, dur:'0:43',
+                des:'La habitación de mis sueños y un árbol con ocho buenas noticias del año. Blender, con código escrito con IA.', den:'My dream room and a tree with eight pieces of good news from the year. Blender, with AI-written code.'},
   prisma:      {t:'Prisma', es:'Cortometraje', en:'Short film', f:'dir', big:1, dur:'12:38',
                 des:'Cortometraje de ficción: creación, dirección, producción y montaje.', den:'Fiction short film: created, directed, produced and edited.'},
   rafy:        {t:'Rafy', es:'Personaje 3D', en:'3D character', f:'3d', big:1, dur:'0:10',
@@ -18,7 +20,7 @@ const WORKS = {
   fukuroshiki: {t:'Fukuroshiki', es:'Spot de producto', en:'Product spot', f:'dir', q:1, dur:'1:25',
                 des:'Spot de producto: dirección, fotografía y montaje.', den:'Product commercial: directing, cinematography and edit.'}
 };
-const ORDER = ['reel3d','reelav','boticario','prisma','rafy','hygeia','fukuroshiki'];
+const ORDER = ['reel3d','reelav','boticario','navidad','prisma','rafy','hygeia','fukuroshiki'];
 
 /* ---------- Idioma ---------- */
 function setLang(l){
